@@ -1,0 +1,24 @@
+# Python virtual environments
+.venv/
+.venv_old/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+# Dataset files
+dataset/raw/*.mat
+outputs/gradio_test_samples/*.mat

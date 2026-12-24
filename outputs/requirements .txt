@@ -1,0 +1,6 @@
+tensorflow>=2.20
+keras-hub
+gradio>=4.0
+scipy
+numpy
+matplotlib

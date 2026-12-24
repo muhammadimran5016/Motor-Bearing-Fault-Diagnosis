@@ -1,0 +1,162 @@
+File,Fault_Class,Sampling_Rate_Hz,Fault_Diameter_in,Motor_Load_HP
+100.mat,Normal,,,3.0
+105.mat,Inner Race Fault,12000.0,0.007,0.0
+106.mat,Inner Race Fault,12000.0,0.007,1.0
+107.mat,Inner Race Fault,12000.0,0.007,2.0
+108.mat,Inner Race Fault,12000.0,0.007,3.0
+109.mat,Inner Race Fault,48000.0,0.007,0.0
+110.mat,Inner Race Fault,48000.0,0.007,1.0
+111.mat,Inner Race Fault,48000.0,0.007,2.0
+112.mat,Inner Race Fault,48000.0,0.007,3.0
+118.mat,Ball Fault,12000.0,0.007,0.0
+119.mat,Ball Fault,12000.0,0.007,1.0
+120.mat,Ball Fault,12000.0,0.007,2.0
+121.mat,Ball Fault,12000.0,0.007,3.0
+122.mat,Ball Fault,48000.0,0.007,0.0
+123.mat,Ball Fault,48000.0,0.007,1.0
+124.mat,Ball Fault,48000.0,0.007,2.0
+125.mat,Ball Fault,48000.0,0.007,3.0
+130.mat,Outer Race Fault,12000.0,0.007,0.0
+131.mat,Outer Race Fault,12000.0,0.007,1.0
+132.mat,Outer Race Fault,12000.0,0.007,2.0
+133.mat,Outer Race Fault,12000.0,0.007,3.0
+135.mat,Outer Race Fault,48000.0,0.007,0.0
+136.mat,Outer Race Fault,48000.0,0.007,1.0
+137.mat,Outer Race Fault,48000.0,0.007,2.0
+138.mat,Outer Race Fault,48000.0,0.007,3.0
+144.mat,Not mapped,,,
+145.mat,Not mapped,,,
+146.mat,Not mapped,,,
+147.mat,Not mapped,,,
+148.mat,Not mapped,,,
+149.mat,Not mapped,,,
+150.mat,Not mapped,,,
+151.mat,Not mapped,,,
+156.mat,Not mapped,,,
+158.mat,Not mapped,,,
+159.mat,Not mapped,,,
+160.mat,Not mapped,,,
+161.mat,Not mapped,,,
+162.mat,Not mapped,,,
+163.mat,Not mapped,,,
+164.mat,Not mapped,,,
+169.mat,Inner Race Fault,12000.0,0.014,0.0
+170.mat,Inner Race Fault,12000.0,0.014,1.0
+171.mat,Inner Race Fault,12000.0,0.014,2.0
+172.mat,Inner Race Fault,12000.0,0.014,3.0
+174.mat,Inner Race Fault,48000.0,0.014,0.0
+175.mat,Inner Race Fault,48000.0,0.014,1.0
+176.mat,Inner Race Fault,48000.0,0.014,2.0
+177.mat,Inner Race Fault,48000.0,0.014,3.0
+185.mat,Ball Fault,12000.0,0.014,0.0
+186.mat,Ball Fault,12000.0,0.014,1.0
+187.mat,Ball Fault,12000.0,0.014,2.0
+188.mat,Ball Fault,12000.0,0.014,3.0
+189.mat,Ball Fault,48000.0,0.014,0.0
+190.mat,Ball Fault,48000.0,0.014,1.0
+191.mat,Ball Fault,48000.0,0.014,2.0
+192.mat,Ball Fault,48000.0,0.014,3.0
+197.mat,Outer Race Fault,12000.0,0.014,0.0
+198.mat,Outer Race Fault,12000.0,0.014,1.0
+199.mat,Outer Race Fault,12000.0,0.014,2.0
+200.mat,Outer Race Fault,12000.0,0.014,3.0
+201.mat,Outer Race Fault,48000.0,0.014,0.0
+202.mat,Outer Race Fault,48000.0,0.014,1.0
+203.mat,Outer Race Fault,48000.0,0.014,2.0
+204.mat,Outer Race Fault,48000.0,0.014,3.0
+209.mat,Inner Race Fault,12000.0,0.021,0.0
+210.mat,Inner Race Fault,12000.0,0.021,1.0
+211.mat,Inner Race Fault,12000.0,0.021,2.0
+212.mat,Inner Race Fault,12000.0,0.021,3.0
+213.mat,Inner Race Fault,48000.0,0.021,0.0
+214.mat,Inner Race Fault,48000.0,0.021,1.0
+215.mat,Inner Race Fault,48000.0,0.021,2.0
+217.mat,Inner Race Fault,48000.0,0.021,3.0
+222.mat,Ball Fault,12000.0,0.021,0.0
+223.mat,Ball Fault,12000.0,0.021,1.0
+224.mat,Ball Fault,12000.0,0.021,2.0
+225.mat,Ball Fault,12000.0,0.021,3.0
+226.mat,Ball Fault,48000.0,0.021,0.0
+227.mat,Ball Fault,48000.0,0.021,1.0
+228.mat,Ball Fault,48000.0,0.021,2.0
+229.mat,Ball Fault,48000.0,0.021,3.0
+234.mat,Outer Race Fault,12000.0,0.021,0.0
+235.mat,Outer Race Fault,12000.0,0.021,1.0
+236.mat,Outer Race Fault,12000.0,0.021,2.0
+237.mat,Outer Race Fault,12000.0,0.021,3.0
+238.mat,Outer Race Fault,48000.0,0.021,0.0
+239.mat,Outer Race Fault,48000.0,0.021,1.0
+240.mat,Outer Race Fault,48000.0,0.021,2.0
+241.mat,Outer Race Fault,48000.0,0.021,3.0
+246.mat,Not mapped,,,
+247.mat,Not mapped,,,
+248.mat,Not mapped,,,
+249.mat,Not mapped,,,
+250.mat,Not mapped,,,
+251.mat,Not mapped,,,
+252.mat,Not mapped,,,
+253.mat,Not mapped,,,
+258.mat,Not mapped,,,
+259.mat,Not mapped,,,
+260.mat,Not mapped,,,
+261.mat,Not mapped,,,
+262.mat,Not mapped,,,
+263.mat,Not mapped,,,
+264.mat,Not mapped,,,
+265.mat,Not mapped,,,
+270.mat,Not mapped,,,
+271.mat,Not mapped,,,
+272.mat,Not mapped,,,
+273.mat,Not mapped,,,
+274.mat,Not mapped,,,
+275.mat,Not mapped,,,
+276.mat,Not mapped,,,
+277.mat,Not mapped,,,
+278.mat,Not mapped,,,
+279.mat,Not mapped,,,
+280.mat,Not mapped,,,
+281.mat,Not mapped,,,
+282.mat,Not mapped,,,
+283.mat,Not mapped,,,
+284.mat,Not mapped,,,
+285.mat,Not mapped,,,
+286.mat,Not mapped,,,
+287.mat,Not mapped,,,
+288.mat,Not mapped,,,
+289.mat,Not mapped,,,
+290.mat,Not mapped,,,
+291.mat,Not mapped,,,
+292.mat,Not mapped,,,
+293.mat,Not mapped,,,
+294.mat,Not mapped,,,
+295.mat,Not mapped,,,
+296.mat,Not mapped,,,
+297.mat,Not mapped,,,
+298.mat,Not mapped,,,
+299.mat,Not mapped,,,
+300.mat,Not mapped,,,
+3001.mat,Not mapped,,,
+3002.mat,Not mapped,,,
+3003.mat,Not mapped,,,
+3004.mat,Not mapped,,,
+3005.mat,Not mapped,,,
+3006.mat,Not mapped,,,
+3007.mat,Not mapped,,,
+3008.mat,Not mapped,,,
+301.mat,Not mapped,,,
+302.mat,Not mapped,,,
+305.mat,Not mapped,,,
+306.mat,Not mapped,,,
+307.mat,Not mapped,,,
+309.mat,Not mapped,,,
+310.mat,Not mapped,,,
+311.mat,Not mapped,,,
+312.mat,Not mapped,,,
+313.mat,Not mapped,,,
+315.mat,Not mapped,,,
+316.mat,Not mapped,,,
+317.mat,Not mapped,,,
+318.mat,Not mapped,,,
+97.mat,Normal,,,0.0
+98.mat,Normal,,,1.0
+99.mat,Normal,,,2.0

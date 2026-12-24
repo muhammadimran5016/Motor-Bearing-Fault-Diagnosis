@@ -1,0 +1,162 @@
+File,Fault_Class,Sampling_Rate_Hz,Fault_Diameter_in,Motor_Load_HP,Bearing_Location
+100.mat,Normal,12000,,3,Drive-End
+105.mat,Inner Race Fault,12000,0.007,0,Drive-End
+106.mat,Inner Race Fault,12000,0.007,1,Drive-End
+107.mat,Inner Race Fault,12000,0.007,2,Drive-End
+108.mat,Inner Race Fault,12000,0.007,3,Drive-End
+109.mat,Inner Race Fault,48000,0.007,0,Drive-End
+110.mat,Inner Race Fault,48000,0.007,1,Drive-End
+111.mat,Inner Race Fault,48000,0.007,2,Drive-End
+112.mat,Inner Race Fault,48000,0.007,3,Drive-End
+118.mat,Ball Fault,12000,0.007,0,Drive-End
+119.mat,Ball Fault,12000,0.007,1,Drive-End
+120.mat,Ball Fault,12000,0.007,2,Drive-End
+121.mat,Ball Fault,12000,0.007,3,Drive-End
+122.mat,Ball Fault,48000,0.007,0,Drive-End
+123.mat,Ball Fault,48000,0.007,1,Drive-End
+124.mat,Ball Fault,48000,0.007,2,Drive-End
+125.mat,Ball Fault,48000,0.007,3,Drive-End
+130.mat,Outer Race Fault,12000,0.007,0,Drive-End
+131.mat,Outer Race Fault,12000,0.007,1,Drive-End
+132.mat,Outer Race Fault,12000,0.007,2,Drive-End
+133.mat,Outer Race Fault,12000,0.007,3,Drive-End
+135.mat,Outer Race Fault,48000,0.007,0,Drive-End
+136.mat,Outer Race Fault,48000,0.007,1,Drive-End
+137.mat,Outer Race Fault,48000,0.007,2,Drive-End
+138.mat,Outer Race Fault,48000,0.007,3,Drive-End
+144.mat,Outer Race Fault,12000,0.007,0,Drive-End
+145.mat,Outer Race Fault,12000,0.007,1,Drive-End
+146.mat,Outer Race Fault,12000,0.007,2,Drive-End
+147.mat,Outer Race Fault,12000,0.007,3,Drive-End
+148.mat,Outer Race Fault,48000,0.007,0,Drive-End
+149.mat,Outer Race Fault,48000,0.007,1,Drive-End
+150.mat,Outer Race Fault,48000,0.007,2,Drive-End
+151.mat,Outer Race Fault,48000,0.007,3,Drive-End
+156.mat,Outer Race Fault,12000,0.007,0,Drive-End
+158.mat,Outer Race Fault,12000,0.007,1,Drive-End
+159.mat,Outer Race Fault,12000,0.007,2,Drive-End
+160.mat,Outer Race Fault,12000,0.007,3,Drive-End
+161.mat,Outer Race Fault,48000,0.007,0,Drive-End
+162.mat,Outer Race Fault,48000,0.007,1,Drive-End
+163.mat,Outer Race Fault,48000,0.007,2,Drive-End
+164.mat,Outer Race Fault,48000,0.007,3,Drive-End
+169.mat,Inner Race Fault,12000,0.014,0,Drive-End
+170.mat,Inner Race Fault,12000,0.014,1,Drive-End
+171.mat,Inner Race Fault,12000,0.014,2,Drive-End
+172.mat,Inner Race Fault,12000,0.014,3,Drive-End
+174.mat,Inner Race Fault,48000,0.014,0,Drive-End
+175.mat,Inner Race Fault,48000,0.014,1,Drive-End
+176.mat,Inner Race Fault,48000,0.014,2,Drive-End
+177.mat,Inner Race Fault,48000,0.014,3,Drive-End
+185.mat,Ball Fault,12000,0.014,0,Drive-End
+186.mat,Ball Fault,12000,0.014,1,Drive-End
+187.mat,Ball Fault,12000,0.014,2,Drive-End
+188.mat,Ball Fault,12000,0.014,3,Drive-End
+189.mat,Ball Fault,48000,0.014,0,Drive-End
+190.mat,Ball Fault,48000,0.014,1,Drive-End
+191.mat,Ball Fault,48000,0.014,2,Drive-End
+192.mat,Ball Fault,48000,0.014,3,Drive-End
+197.mat,Outer Race Fault,12000,0.014,0,Drive-End
+198.mat,Outer Race Fault,12000,0.014,1,Drive-End
+199.mat,Outer Race Fault,12000,0.014,2,Drive-End
+200.mat,Outer Race Fault,12000,0.014,3,Drive-End
+201.mat,Outer Race Fault,48000,0.014,0,Drive-End
+202.mat,Outer Race Fault,48000,0.014,1,Drive-End
+203.mat,Outer Race Fault,48000,0.014,2,Drive-End
+204.mat,Outer Race Fault,48000,0.014,3,Drive-End
+209.mat,Inner Race Fault,12000,0.021,0,Drive-End
+210.mat,Inner Race Fault,12000,0.021,1,Drive-End
+211.mat,Inner Race Fault,12000,0.021,2,Drive-End
+212.mat,Inner Race Fault,12000,0.021,3,Drive-End
+213.mat,Inner Race Fault,48000,0.021,0,Drive-End
+214.mat,Inner Race Fault,48000,0.021,1,Drive-End
+215.mat,Inner Race Fault,48000,0.021,2,Drive-End
+217.mat,Inner Race Fault,48000,0.021,3,Drive-End
+222.mat,Ball Fault,12000,0.021,0,Drive-End
+223.mat,Ball Fault,12000,0.021,1,Drive-End
+224.mat,Ball Fault,12000,0.021,2,Drive-End
+225.mat,Ball Fault,12000,0.021,3,Drive-End
+226.mat,Ball Fault,48000,0.021,0,Drive-End
+227.mat,Ball Fault,48000,0.021,1,Drive-End
+228.mat,Ball Fault,48000,0.021,2,Drive-End
+229.mat,Ball Fault,48000,0.021,3,Drive-End
+234.mat,Outer Race Fault,12000,0.021,0,Drive-End
+235.mat,Outer Race Fault,12000,0.021,1,Drive-End
+236.mat,Outer Race Fault,12000,0.021,2,Drive-End
+237.mat,Outer Race Fault,12000,0.021,3,Drive-End
+238.mat,Outer Race Fault,48000,0.021,0,Drive-End
+239.mat,Outer Race Fault,48000,0.021,1,Drive-End
+240.mat,Outer Race Fault,48000,0.021,2,Drive-End
+241.mat,Outer Race Fault,48000,0.021,3,Drive-End
+246.mat,Outer Race Fault,12000,0.021,0,Drive-End
+247.mat,Outer Race Fault,12000,0.021,1,Drive-End
+248.mat,Outer Race Fault,12000,0.021,2,Drive-End
+249.mat,Outer Race Fault,12000,0.021,3,Drive-End
+250.mat,Outer Race Fault,48000,0.021,0,Drive-End
+251.mat,Outer Race Fault,48000,0.021,1,Drive-End
+252.mat,Outer Race Fault,48000,0.021,2,Drive-End
+253.mat,Outer Race Fault,48000,0.021,3,Drive-End
+258.mat,Outer Race Fault,12000,0.021,0,Drive-End
+259.mat,Outer Race Fault,12000,0.021,1,Drive-End
+260.mat,Outer Race Fault,12000,0.021,2,Drive-End
+261.mat,Outer Race Fault,12000,0.021,3,Drive-End
+262.mat,Outer Race Fault,48000,0.021,0,Drive-End
+263.mat,Outer Race Fault,48000,0.021,1,Drive-End
+264.mat,Outer Race Fault,48000,0.021,2,Drive-End
+265.mat,Outer Race Fault,48000,0.021,3,Drive-End
+270.mat,Inner Race Fault,12000,0.021,0,Fan-End
+271.mat,Inner Race Fault,12000,0.021,1,Fan-End
+272.mat,Inner Race Fault,12000,0.021,2,Fan-End
+273.mat,Inner Race Fault,12000,0.021,3,Fan-End
+274.mat,Inner Race Fault,12000,0.014,0,Fan-End
+275.mat,Inner Race Fault,12000,0.014,1,Fan-End
+276.mat,Inner Race Fault,12000,0.014,2,Fan-End
+277.mat,Inner Race Fault,12000,0.014,3,Fan-End
+278.mat,Inner Race Fault,12000,0.007,0,Fan-End
+279.mat,Inner Race Fault,12000,0.007,1,Fan-End
+280.mat,Inner Race Fault,12000,0.007,2,Fan-End
+281.mat,Inner Race Fault,12000,0.007,3,Fan-End
+282.mat,Ball Fault,12000,0.007,0,Fan-End
+283.mat,Ball Fault,12000,0.007,1,Fan-End
+284.mat,Ball Fault,12000,0.007,2,Fan-End
+285.mat,Ball Fault,12000,0.007,3,Fan-End
+286.mat,Ball Fault,12000,0.014,0,Fan-End
+287.mat,Ball Fault,12000,0.014,1,Fan-End
+288.mat,Ball Fault,12000,0.014,2,Fan-End
+289.mat,Ball Fault,12000,0.014,3,Fan-End
+290.mat,Ball Fault,12000,0.021,0,Fan-End
+291.mat,Ball Fault,12000,0.021,1,Fan-End
+292.mat,Ball Fault,12000,0.021,2,Fan-End
+293.mat,Ball Fault,12000,0.021,3,Fan-End
+294.mat,Outer Race Fault,12000,0.007,0,Fan-End
+295.mat,Outer Race Fault,12000,0.007,1,Fan-End
+296.mat,Outer Race Fault,12000,0.007,2,Fan-End
+297.mat,Outer Race Fault,12000,0.007,3,Fan-End
+298.mat,Outer Race Fault,12000,0.007,0,Fan-End
+299.mat,Outer Race Fault,12000,0.007,1,Fan-End
+300.mat,Outer Race Fault,12000,0.007,2,Fan-End
+3001.mat,Inner Race Fault,12000,0.028,0,Drive-End
+3002.mat,Inner Race Fault,12000,0.028,1,Drive-End
+3003.mat,Inner Race Fault,12000,0.028,2,Drive-End
+3004.mat,Inner Race Fault,12000,0.028,3,Drive-End
+3005.mat,Ball Fault,12000,0.028,0,Drive-End
+3006.mat,Ball Fault,12000,0.028,1,Drive-End
+3007.mat,Ball Fault,12000,0.028,2,Drive-End
+3008.mat,Ball Fault,12000,0.028,3,Drive-End
+301.mat,Outer Race Fault,12000,0.007,3,Fan-End
+302.mat,Outer Race Fault,12000,0.007,0,Fan-End
+305.mat,Outer Race Fault,12000,0.007,1,Fan-End
+306.mat,Outer Race Fault,12000,0.007,2,Fan-End
+307.mat,Outer Race Fault,12000,0.007,3,Fan-End
+309.mat,Outer Race Fault,12000,0.014,0,Fan-End
+310.mat,Outer Race Fault,12000,0.014,1,Fan-End
+311.mat,Outer Race Fault,12000,0.014,2,Fan-End
+312.mat,Outer Race Fault,12000,0.014,3,Fan-End
+313.mat,Outer Race Fault,12000,0.014,0,Fan-End
+315.mat,Outer Race Fault,12000,0.021,0,Fan-End
+316.mat,Outer Race Fault,12000,0.021,0,Fan-End
+317.mat,Outer Race Fault,12000,0.021,1,Fan-End
+318.mat,Outer Race Fault,12000,0.021,2,Fan-End
+97.mat,Normal,12000,,0,Drive-End
+98.mat,Normal,12000,,1,Drive-End
+99.mat,Normal,12000,,2,Drive-End
